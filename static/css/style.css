@@ -1,0 +1,72 @@
+/* Fuente general */
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Fondo con degradado */
+body {
+  background: linear-gradient(135deg, #f3f4f6, #dbeafe);
+  min-height: 100vh;
+}
+
+/* Título principal */
+.titulo {
+  text-align: center;
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: #1d4ed8;
+  margin-bottom: 25px;
+}
+
+/* Tarjeta del formulario */
+.form-card {
+  background: white;
+  max-width: 700px;
+  margin: auto;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* Inputs */
+.form-input {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  margin-bottom: 15px;
+  transition: 0.3s;
+}
+
+.form-input:focus {
+  border-color: #2563eb;
+  outline: none;
+  box-shadow: 0px 0px 8px rgba(37, 99, 235, 0.3);
+}
+
+/* Botón */
+.btn-guardar {
+  width: 100%;
+  padding: 12px;
+  background-color: #2563eb;
+  color: white;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-guardar:hover {
+  background-color: #1e40af;
+  transform: translateY(-2px);
+}
+
+/* Banner */
+.banner {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 15px;
+  margin-bottom: 20px;
+}
